@@ -12,6 +12,7 @@ Variáveis de ambiente:
 
 import json
 import os
+import urllib.error
 import urllib.request
 from datetime import datetime, timezone
 from xml.sax.saxutils import escape
@@ -27,6 +28,12 @@ CORES_LINGUAGENS = {
     "C++": "#f34b7d", "C": "#555555", "TypeScript": "#3178c6", "Shell": "#89e051",
     "Dockerfile": "#384d54", "Makefile": "#427819",
 }
+EXTENSOES = {
+    ".py": "Python", ".html": "HTML", ".htm": "HTML", ".css": "CSS", ".scss": "CSS",
+    ".js": "JavaScript", ".ts": "TypeScript", ".c": "C", ".h": "C", ".cpp": "C++",
+    ".hpp": "C++", ".ino": "C++", ".sh": "Shell",
+}
+IGNORAR = ("venv/", ".venv/", "env/", ".env/", "node_modules/", "site-packages/", "migrations/", ".min.")
 FONTE = "'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif"
 
 
@@ -62,8 +69,17 @@ def coletar():
     for repo in repos:
         nome = repo["full_name"]
         estrelas += repo["stargazers_count"]
-        for lang, qtd in get(f"/repos/{nome}/languages").items():
-            linguagens[lang] = linguagens.get(lang, 0) + qtd
+        # Conta pelos arquivos atuais do repositório (ignora dependências e código gerado)
+        try:
+            arvore = get(f"/repos/{nome}/git/trees/{repo['default_branch']}?recursive=1")
+        except urllib.error.HTTPError:  # repositório vazio
+            arvore = {"tree": []}
+        for item in arvore["tree"]:
+            caminho = item["path"].lower()
+            ext = os.path.splitext(caminho)[1]
+            if item["type"] == "blob" and ext in EXTENSOES and not any(p in caminho for p in IGNORAR):
+                lang = EXTENSOES[ext]
+                linguagens[lang] = linguagens.get(lang, 0) + item.get("size", 0)
         try:
             commits += len(paginar(f"/repos/{nome}/commits?author={USER}"))
         except urllib.error.HTTPError:  # repositório vazio
