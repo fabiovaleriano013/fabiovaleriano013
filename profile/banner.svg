@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-label="Fábio Valeriano — Backend Python/Django, ESP32 e IoT">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#04120b"/>
+      <stop offset="0.55" stop-color="#082a17"/>
+      <stop offset="1" stop-color="#0f3d1f"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.78" cy="0.5" r="0.45">
+      <stop offset="0" stop-color="#4ade80" stop-opacity="0.18"/>
+      <stop offset="1" stop-color="#4ade80" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#4ade80" fill-opacity="0.07"/>
+    </pattern>
+    <clipPath id="card"><rect width="1200" height="300" rx="18"/></clipPath>
+    <style>
+      .trace { fill: none; stroke: #1c6b3c; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+      .signal { fill: none; stroke: #86efac; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round;
+                stroke-dasharray: 26 600; animation: flow 4s linear infinite; }
+      .s2 { animation-delay: -1.3s; animation-duration: 5s; }
+      .s3 { animation-delay: -2.6s; animation-duration: 3.6s; }
+      .s4 { animation-delay: -0.7s; animation-duration: 4.6s; }
+      .s5 { animation-delay: -3.1s; animation-duration: 5.4s; }
+      .s6 { animation-delay: -1.9s; animation-duration: 4.2s; }
+      @keyframes flow { from { stroke-dashoffset: 626; } to { stroke-dashoffset: 0; } }
+      .pad { fill: #0b2a18; stroke: #4ade80; stroke-width: 2; }
+      .blink { animation: blink 2.4s ease-in-out infinite; }
+      .b2 { animation-delay: -0.8s; } .b3 { animation-delay: -1.6s; }
+      @keyframes blink { 0%,100% { fill-opacity: 0.25; } 50% { fill-opacity: 1; } }
+      .led { animation: led 1.2s steps(1) infinite; }
+      @keyframes led { 0% { fill: #4ade80; } 50% { fill: #14532d; } }
+      .cursor { animation: cursor 1s steps(1) infinite; }
+      @keyframes cursor { 0% { opacity: 1; } 50% { opacity: 0; } }
+      .name { font: 700 62px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; fill: #f0fdf4; }
+      .role { font: 600 24px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; fill: #86efac; }
+      .mono { font: 500 18px 'Cascadia Code', 'Fira Code', Consolas, 'DejaVu Sans Mono', monospace; }
+      .chip-label { font: 700 20px 'Cascadia Code', Consolas, 'DejaVu Sans Mono', monospace; fill: #bbf7d0; letter-spacing: 2px; }
+      .chip-sub { font: 500 11px 'Cascadia Code', Consolas, 'DejaVu Sans Mono', monospace; fill: #4ade80; letter-spacing: 1px; }
+      @media (prefers-reduced-motion: reduce) { .signal, .blink, .led, .cursor { animation: none; } }
+    </style>
+  </defs>
+
+  <g clip-path="url(#card)">
+    <rect width="1200" height="300" fill="url(#bg)"/>
+    <rect width="1200" height="300" fill="url(#dots)"/>
+    <rect width="1200" height="300" fill="url(#glow)"/>
+
+    <!-- trilhas do circuito -->
+    <g>
+      <path id="t1" class="trace" d="M890 110 V60 H1010 V0"/>
+      <path id="t2" class="trace" d="M930 110 V80 H1120 V30 H1200"/>
+      <path id="t3" class="trace" d="M1010 150 H1080 V120 H1200"/>
+      <path id="t4" class="trace" d="M1010 180 H1100 V240 H1200"/>
+      <path id="t5" class="trace" d="M930 220 V260 H1040 V300"/>
+      <path id="t6" class="trace" d="M850 180 H760 V250 H660"/>
+      <path class="trace" d="M850 140 H780 V90 H700"/>
+      <path class="trace" d="M890 220 V275 H820"/>
+      <path class="trace" d="M970 110 V40"/>
+      <path class="trace" d="M970 220 V285"/>
+    </g>
+    <g>
+      <path class="signal"    d="M890 110 V60 H1010 V0"/>
+      <path class="signal s2" d="M930 110 V80 H1120 V30 H1200"/>
+      <path class="signal s3" d="M1010 150 H1080 V120 H1200"/>
+      <path class="signal s4" d="M1010 180 H1100 V240 H1200"/>
+      <path class="signal s5" d="M930 220 V260 H1040 V300"/>
+      <path class="signal s6" d="M850 180 H760 V250 H660"/>
+    </g>
+    <g>
+      <circle class="pad blink"    cx="700" cy="90"  r="6"/>
+      <circle class="pad blink b2" cx="660" cy="250" r="6"/>
+      <circle class="pad blink b3" cx="820" cy="275" r="6"/>
+      <circle class="pad blink b2" cx="970" cy="40"  r="6"/>
+      <circle class="pad blink"    cx="970" cy="285" r="6"/>
+    </g>
+
+    <!-- chip ESP32 -->
+    <g>
+      <g stroke="#4ade80" stroke-width="3" stroke-linecap="round" stroke-opacity="0.7">
+        <path d="M870 110 v-8 M890 110 v-8 M910 110 v-8 M930 110 v-8 M950 110 v-8 M970 110 v-8 M990 110 v-8"/>
+        <path d="M870 220 v8 M890 220 v8 M910 220 v8 M930 220 v8 M950 220 v8 M970 220 v8 M990 220 v8"/>
+        <path d="M850 130 h-8 M850 150 h-8 M850 170 h-8 M850 190 h-8 M850 210 h-8"/>
+        <path d="M1010 130 h8 M1010 150 h8 M1010 170 h8 M1010 190 h8 M1010 210 h8"/>
+      </g>
+      <rect x="850" y="110" width="160" height="110" rx="10" fill="#06190e" stroke="#4ade80" stroke-width="2"/>
+      <rect x="862" y="122" width="136" height="86" rx="6" fill="none" stroke="#1c6b3c" stroke-width="1.5"/>
+      <text class="chip-label" x="930" y="168" text-anchor="middle">ESP32</text>
+      <text class="chip-sub" x="930" y="190" text-anchor="middle">WI-FI · IoT</text>
+      <circle class="led" cx="992" cy="132" r="5" fill="#4ade80"/>
+    </g>
+
+    <!-- texto -->
+    <text class="name" x="70" y="128">Fábio Valeriano</text>
+    <text class="role" x="72" y="172">Backend Python/Django · Sistemas Embarcados · IoT</text>
+    <rect x="70" y="200" width="430" height="40" rx="8" fill="#03100a" fill-opacity="0.75" stroke="#1c6b3c"/>
+    <text class="mono" x="88" y="226"><tspan fill="#4ade80">$</tspan><tspan fill="#d1fae5"> conectando o campo à tecnologia</tspan></text>
+    <rect class="cursor" x="478" y="211" width="10" height="20" fill="#4ade80"/>
+  </g>
+</svg>

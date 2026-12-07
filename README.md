@@ -1,16 +1,11 @@
-<div align="center">
+<img src="profile/banner.svg" alt="Fábio Valeriano — Backend Python/Django, Sistemas Embarcados e IoT" width="100%"/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:052e16,50:14532d,100:65a30d&height=220&section=header&text=F%C3%A1bio%20Valeriano&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=Backend%20Python%2FDjango%20%7C%20Sistemas%20Embarcados%20e%20IoT&descSize=19&descAlignY=60" alt="Fábio Valeriano — Backend Python/Django | Sistemas Embarcados e IoT" width="100%"/>
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1500&color=4ADE80&center=true&vCenter=true&width=640&lines=Backend+com+Python+e+Django;ESP32%2C+Arduino+e+Internet+das+Coisas;Tecnologia+para+acessibilidade;Software+para+o+agroneg%C3%B3cio" alt="Backend com Python e Django · ESP32, Arduino e IoT · Tecnologia para acessibilidade · Software para o agronegócio"/>
-
-<br/>
-
-<a href="mailto:fabiovaleriano9@gmail.com"><img src="https://img.shields.io/badge/E--mail-14532d?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail"/></a>
-<a href="http://lattes.cnpq.br/3144214248344213"><img src="https://img.shields.io/badge/Curr%C3%ADculo_Lattes-1E5BA8?style=for-the-badge" alt="Currículo Lattes"/></a>
-<a href="https://github.com/fabiovaleriano013"><img src="https://img.shields.io/badge/GitHub-161B22?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
-
-</div>
+<p align="center">
+  <a href="https://www.linkedin.com/in/f%C3%A1bio-valeriano-1a348b39b/"><img src="https://img.shields.io/badge/LinkedIn-F%C3%A1bio_Valeriano-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="https://www.instagram.com/fabiovalerian0/"><img src="https://img.shields.io/badge/Instagram-%40fabiovalerian0-E4405F?style=flat-square&logo=instagram&logoColor=white" alt="Instagram"/></a>
+  <a href="mailto:fabiovaleriano9@gmail.com"><img src="https://img.shields.io/badge/E--mail-fabiovaleriano9%40gmail.com-14532d?style=flat-square&logo=gmail&logoColor=white" alt="E-mail"/></a>
+  <a href="http://lattes.cnpq.br/3144214248344213"><img src="https://img.shields.io/badge/Lattes-curr%C3%ADculo-1E5BA8?style=flat-square" alt="Currículo Lattes"/></a>
+</p>
 
 ---
 
@@ -131,16 +126,14 @@ CRUD de contatos com formulários Django, Bootstrap 5 e script de configuração
 
 <img src="https://ghchart.rshah.org/2ea043/fabiovaleriano013" alt="Gráfico de contribuições no último ano" width="100%"/>
 
-<sub>Os cartões são atualizados todo dia por uma GitHub Action. As linguagens mostram a proporção de código nos repositórios públicos, não o nível em cada uma.</sub>
+<sub>Os cartões são gerados todo dia por um script próprio (<code>scripts/gerar_cartoes.py</code>) rodando numa GitHub Action. As linguagens mostram a proporção de código nos repositórios públicos, não o nível em cada uma.</sub>
 
 </div>
 
 ---
 
-<div align="center">
+<p align="center">
+  Quer conversar sobre um projeto ou uma vaga? Me chama no <a href="https://www.linkedin.com/in/f%C3%A1bio-valeriano-1a348b39b/">LinkedIn</a> ou por <a href="mailto:fabiovaleriano9@gmail.com">e-mail</a>.
+</p>
 
-Quer conversar sobre um projeto ou uma vaga? É só mandar um e-mail.
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:65a30d,50:14532d,100:052e16&height=100&section=footer" width="100%" alt=""/>
-
-</div>
+<img src="profile/footer.svg" width="100%" alt=""/>
