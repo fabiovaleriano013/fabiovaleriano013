@@ -9,7 +9,7 @@
 
 ---
 
-## 🙋 Sobre mim
+## Sobre mim
 
 Sou graduando em Ciência da Computação no **IFSULDEMINAS — Câmpus Muzambinho** (2023–2026) e trabalho como técnico em informática. Venho da agricultura familiar e busco unir essa vivência no campo — cafeicultura e agronegócio — ao desenvolvimento de software para resolver problemas reais.
 
@@ -19,7 +19,7 @@ Moro em Monte Belo, Minas Gerais.
 
 ---
 
-## 🛠 Tecnologias
+## Tecnologias
 
 <div align="center">
 
@@ -36,9 +36,9 @@ Moro em Monte Belo, Minas Gerais.
 
 ---
 
-## 🚀 Projetos
+## Projetos
 
-### ♿ Lavadora Acessível — TCC
+### Lavadora Acessível — TCC
 
 Sistema em ESP32 que controla uma máquina de lavar Consul por uma interface web acessível e por comandos de voz pela Siri (app Atalhos), com estimativa do tempo de lavagem. Pensado para pessoas com deficiência visual e validado com participantes reais.
 
@@ -53,7 +53,7 @@ Sistema em ESP32 que controla uma máquina de lavar Consul por uma interface web
   <tr>
     <td width="50%" valign="top">
 
-#### ⚔ PyFighter 2D
+#### PyFighter 2D
 Jogo de luta local para dois jogadores, com física, HUD e personagens e mapas carregados direto das pastas de assets.
 
 `Python` · `Pygame` · `POO`
@@ -63,7 +63,7 @@ Jogo de luta local para dois jogadores, com física, HUD e personagens e mapas c
 </td>
     <td width="50%" valign="top">
 
-#### 🎾 Arena 7
+#### Arena 7
 Gerenciador de torneios de beach tennis: sorteio de grupos, painel de quadras, placares e mata-mata, tudo em um único arquivo HTML.
 
 `HTML` · `CSS` · `JavaScript`
@@ -75,7 +75,7 @@ Gerenciador de torneios de beach tennis: sorteio de grupos, painel de quadras, p
   <tr>
     <td width="50%" valign="top">
 
-#### 📢 Col@bore!
+#### Col@bore!
 Sistema em equipe para relatar problemas de infraestrutura do câmpus, com detecção de relatos repetidos e acompanhamento de status.
 
 `Django` · `JavaScript` · `AJAX`
@@ -85,7 +85,7 @@ Sistema em equipe para relatar problemas de infraestrutura do câmpus, com detec
 </td>
     <td width="50%" valign="top">
 
-#### 📇 Cadastro de Contatos
+#### Cadastro de Contatos
 CRUD de contatos com formulários Django, Bootstrap 5 e script de configuração automática do ambiente.
 
 `Django` · `Bootstrap`
@@ -98,24 +98,24 @@ CRUD de contatos com formulários Django, Bootstrap 5 e script de configuração
 
 ---
 
-## 💼 Experiência
+## Experiência
 
 - **Técnico em Informática** — Eros Informática *(out/2024 – atual)*: montagem e manutenção de computadores e impressoras, infraestrutura de rede e suporte a sistemas operacionais.
 - **Desenvolvedor Web** — IFSULDEMINAS, Câmpus Muzambinho *(set/2023 – set/2024)*: sistemas em Django para gestão de agroindústria e de máquinas e implementos agrícolas, com PostgreSQL/MySQL e Git.
 
-## 📄 Publicações
+## Publicações
 
 - **M.I.A — Administração de Máquinas e Implementos Agrícolas** (2023) — 16ª Jornada Científica e Tecnológica do IFSULDEMINAS · [artigo](https://josif.ifsuldeminas.edu.br/ojs/index.php/anais/article/view/1833)
 - **Solução digital para gestão agroindustrial: sistema web para operações de entrada, saída e produção** (2023) — 16ª JCT do IFSULDEMINAS · [artigo](https://josif.ifsuldeminas.edu.br/ojs/index.php/anais/article/view/2526)
 - **Home Training: uma aplicação para gerenciar treinos** (2022) — 14ª JCT do IFSULDEMINAS · [artigo](https://josif.ifsuldeminas.edu.br/ojs/index.php/anais/article/view/297)
 
-## 🏅 Eventos
+## Eventos
 
 - XXX Maratona de Programação
 
 ---
 
-## 📊 Atividade no GitHub
+## Atividade no GitHub
 
 <div align="center">
 
