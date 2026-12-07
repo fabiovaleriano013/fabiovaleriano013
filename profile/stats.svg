@@ -3,10 +3,10 @@
   <circle cx="24" cy="30" r="5" fill="#4ade80"/>
   <text x="38" y="36" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="700" fill="#bbf7d0">Resumo do GitHub</text>
   <text x="24" y="74" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#a7c4b2">Repositórios públicos</text>
-  <text x="356" y="74" text-anchor="end" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="700" fill="#f0fdf4">4</text>
+  <text x="356" y="74" text-anchor="end" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="700" fill="#f0fdf4">5</text>
   <text x="24" y="104" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#a7c4b2">Commits nos meus repositórios</text>
-  <text x="356" y="104" text-anchor="end" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="700" fill="#f0fdf4">18</text>
+  <text x="356" y="104" text-anchor="end" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="700" fill="#f0fdf4">24</text>
   <text x="24" y="134" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#a7c4b2">Linguagens usadas</text>
-  <text x="356" y="134" text-anchor="end" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="700" fill="#f0fdf4">4</text>
+  <text x="356" y="134" text-anchor="end" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="700" fill="#f0fdf4">6</text>
   <text x="24" y="182" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="11" fill="#4b7a5e">atualizado em 07/12/2026</text>
 </svg>

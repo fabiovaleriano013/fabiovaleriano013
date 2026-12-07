@@ -5,17 +5,23 @@
   <clipPath id="barra"><rect x="24" y="56" width="332" height="10" rx="5"/></clipPath>
   <rect x="24" y="56" width="332" height="10" rx="5" fill="#123222"/>
   <g clip-path="url(#barra)">
-  <rect x="24.0" y="56" width="156.7" height="10" fill="#3776ab"/>
-  <rect x="180.7" y="56" width="135.8" height="10" fill="#e34f26"/>
-  <rect x="316.5" y="56" width="28.7" height="10" fill="#f1e05a"/>
-  <rect x="345.2" y="56" width="10.8" height="10" fill="#663399"/>
+  <rect x="24.0" y="56" width="139.4" height="10" fill="#3776ab"/>
+  <rect x="163.4" y="56" width="120.7" height="10" fill="#e34f26"/>
+  <rect x="284.1" y="56" width="30.7" height="10" fill="#555555"/>
+  <rect x="314.8" y="56" width="25.5" height="10" fill="#f1e05a"/>
+  <rect x="340.3" y="56" width="9.6" height="10" fill="#663399"/>
+  <rect x="349.9" y="56" width="6.1" height="10" fill="#f34b7d"/>
   </g>
   <circle cx="29" cy="93" r="5" fill="#3776ab"/>
-  <text x="40" y="98" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#d1fae5">Python <tspan fill="#6b9c7f">47.2%</tspan></text>
+  <text x="40" y="98" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#d1fae5">Python <tspan fill="#6b9c7f">42.0%</tspan></text>
   <circle cx="199" cy="93" r="5" fill="#e34f26"/>
-  <text x="210" y="98" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#d1fae5">HTML <tspan fill="#6b9c7f">40.9%</tspan></text>
-  <circle cx="29" cy="121" r="5" fill="#f1e05a"/>
-  <text x="40" y="126" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#d1fae5">JavaScript <tspan fill="#6b9c7f">8.6%</tspan></text>
-  <circle cx="199" cy="121" r="5" fill="#663399"/>
-  <text x="210" y="126" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#d1fae5">CSS <tspan fill="#6b9c7f">3.3%</tspan></text>
+  <text x="210" y="98" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#d1fae5">HTML <tspan fill="#6b9c7f">36.4%</tspan></text>
+  <circle cx="29" cy="121" r="5" fill="#555555"/>
+  <text x="40" y="126" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#d1fae5">C <tspan fill="#6b9c7f">9.3%</tspan></text>
+  <circle cx="199" cy="121" r="5" fill="#f1e05a"/>
+  <text x="210" y="126" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#d1fae5">JavaScript <tspan fill="#6b9c7f">7.7%</tspan></text>
+  <circle cx="29" cy="149" r="5" fill="#663399"/>
+  <text x="40" y="154" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#d1fae5">CSS <tspan fill="#6b9c7f">2.9%</tspan></text>
+  <circle cx="199" cy="149" r="5" fill="#f34b7d"/>
+  <text x="210" y="154" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#d1fae5">C++ <tspan fill="#6b9c7f">1.8%</tspan></text>
 </svg>
