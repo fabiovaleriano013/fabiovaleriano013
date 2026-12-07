@@ -40,7 +40,7 @@ Moro em Monte Belo, Minas Gerais.
 
 ### [Lavadora Acessível — TCC](https://github.com/fabiovaleriano013/ProjetoLavadora)
 
-Sistema em ESP32 que controla uma máquina de lavar Consul por uma interface web acessível e por comandos de voz pela Siri (app Atalhos), com estimativa do tempo de lavagem. Pensado para pessoas com deficiência visual e validado com participantes reais.
+Sistema em ESP32 que controla uma máquina de lavar Consul por uma interface web acessível e por comandos de voz pela Siri (app Atalhos), com acompanhamento do tempo de lavagem. Pensado para pessoas com deficiência visual e validado com participantes reais.
 
 ![ESP32](https://img.shields.io/badge/ESP32-14532d?style=flat-square&logo=espressif&logoColor=white)
 ![C++](https://img.shields.io/badge/C%2B%2B-052e16?style=flat-square&logo=cplusplus&logoColor=white)
